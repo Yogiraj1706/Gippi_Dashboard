@@ -7,7 +7,7 @@ export default function Navbar({ filter, setFilter, searchTerm, setSearchTerm })
     <nav className="navbar navbar-expand-lg">
       <div className="container-fluid">
         <a className="brand" href="#">
-          <i className="bi bi-google">GIPPI</i>
+          <i className="bi bi-google">GRIPPI</i>
         </a>
         <button
           className="navbar-toggler"
