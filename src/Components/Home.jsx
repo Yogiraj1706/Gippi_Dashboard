@@ -8,14 +8,12 @@ function Home() {
   const [filter, setFilter] = useState("All");
   const [searchTerm, setSearchTerm] = useState("");
 
-  // Filtered campaigns
   const filteredCampaigns = campaigns.filter((c) => {
     const matchesFilter = filter === "All" ? true : c.status === filter;
     const matchesSearch = c.name.toLowerCase().includes(searchTerm.toLowerCase());
     return matchesFilter && matchesSearch;
   });
 
-  // Toggle status
   const toggleStatus = (id) => {
     setCampaigns((prev) =>
       prev.map((c) =>
@@ -26,7 +24,6 @@ function Home() {
 
   return (
     <>
-      {/* Navbar */}
       <Navbar
         filter={filter}
         setFilter={setFilter}
@@ -36,7 +33,6 @@ function Home() {
 
       <Heading />
 
-      {/* Campaign Table */}
       <div className="container mt-3">
         <div className="row fw-bold bg-light p-2 border">
           <div className="col">Campaign</div>
@@ -46,7 +42,6 @@ function Home() {
           <div className="col">Impressions</div>
         </div>
 
-        {/* Data Rows */}
         {filteredCampaigns.map((campaign) => (
           <div key={campaign.id} className="row p-2 border align-items-center">
             <div className="col">{campaign.name}</div>

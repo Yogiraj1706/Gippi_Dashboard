@@ -23,7 +23,7 @@ export default function Navbar({ filter, setFilter, searchTerm, setSearchTerm })
 
         <div className="collapse navbar-collapse" id="navbarSupportedContent">
           <ul className="navbar-nav me-auto mb-2 mb-lg-0">
-            {/* Dropdown Filter */}
+
             <li className="nav-item dropdown">
               <a
                 className="dropdown-toggle"
@@ -55,7 +55,7 @@ export default function Navbar({ filter, setFilter, searchTerm, setSearchTerm })
             </li>
           </ul>
 
-          {/* Search box */}
+
           <form className="d-flex" onSubmit={handleSearch}>
             <input
               className="form-control me-2"
